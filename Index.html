@@ -1,0 +1,110 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0f172a">
+    <title>DOCD.AI | NEET PG 2027</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="header">
+    <div class="brand">DOCD<span>.AI</span></div>
+    <p>YOUR MEDICAL LEARNING SPACE</p>
+    <div class="tag">NEET PG 2027</div>
+</header>
+
+<main class="container">
+
+    <section class="welcome">
+        <p class="eyebrow">WELCOME BACK,DIVAKAR </p>
+        <h1>Your Action Today .<br><span>Your Future Tomorrow </span></h1>
+        <p>Learn. Practice. Improve. Repeat.</p>
+    </section>
+
+    <section class="stats">
+        <div class="stat-card">
+            <span>Questions</span>
+            <h2 id="total-attempted">0</h2>
+        </div>
+        <div class="stat-card">
+            <span>Correct</span>
+            <h2 id="total-correct">0</h2>
+        </div>
+        <div class="stat-card">
+            <span>Accuracy</span>
+            <h2 id="total-accuracy">0%</h2>
+        </div>
+    </section>
+
+    <section class="card">
+        <p class="eyebrow">YOUR DAILY TARGET</p>
+        <h2>4 Hours of Study</h2>
+        <p>Small progress every day makes a big difference.</p>
+    </section>
+
+    <section class="exam-card" id="exam-section">
+
+        <div class="exam-top">
+            <div>
+                <p class="eyebrow">PRACTICE MODE</p>
+                <h2>Medical MCQ Exam</h2>
+            </div>
+            <div class="timer" id="timer">05:00</div>
+        </div>
+
+        <div class="progress-track">
+            <div id="progress-bar"></div>
+        </div>
+
+        <div class="question-info">
+            <span id="question-number">Question 1 of 5</span>
+            <span>+4 correct | -1 wrong</span>
+        </div>
+
+        <div id="question-container">
+            <h3 id="question">Press Start Exam to begin.</h3>
+            <div id="options"></div>
+        </div>
+
+        <div class="navigation">
+            <button id="previous-btn" onclick="previousQuestion()" disabled>
+                Previous
+            </button>
+            <button id="next-btn" onclick="nextQuestion()" disabled>
+                Next
+            </button>
+        </div>
+
+        <button class="start-btn" id="start-btn" onclick="startExam()">
+            Start Exam
+        </button>
+
+        <button class="submit-btn" id="submit-btn"
+            onclick="submitExam()" disabled>
+            Submit Exam
+        </button>
+
+        <div id="result"></div>
+
+    </section>
+
+    <section class="card">
+        <p class="eyebrow">YOUR GOAL</p>
+        <h2>NEET PG 2027</h2>
+        <p>One question at a time. One step closer to your dream.</p>
+    </section>
+
+</main>
+
+<footer>
+    DOCD.AI © 2026 | Built for your medical journey
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
